@@ -72,7 +72,7 @@ Convai builds conversational AI for interactive characters in games and virtual 
 
 Everything profiled for Convai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/convai-com/](https://apis.io/providers/convai-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (13)
 
 - [Convai Characters API](https://apis.io/apis/convai-com/convai-com-characters-api/) — The Characters API from Convai — 6 operation(s) for characters.
 - [Convai Chat History API](https://apis.io/apis/convai-com/convai-com-chat-history-api/) — The Chat History API from Convai — 2 operation(s) for chat history.
@@ -80,10 +80,13 @@ Everything profiled for Convai is published on APIs.io rather than in this repos
 - [Convai Evaluation API](https://apis.io/apis/convai-com/convai-com-evaluation-api/) — The Evaluation API from Convai — 1 operation(s) for evaluation.
 - [Convai Interaction API](https://apis.io/apis/convai-com/convai-com-interaction-api/) — The Interaction API from Convai — 1 operation(s) for interaction.
 - [Convai Knowledge Bank API](https://apis.io/apis/convai-com/convai-com-knowledge-bank-api/) — The Knowledge Bank API from Convai — 4 operation(s) for knowledge bank.
-- [Convai Live API](https://apis.io/apis/convai-com/convai-com-live-api/) — The Live API from Convai — 1 operation(s) for live.
 - [Convai Narrative API](https://apis.io/apis/convai-com/convai-com-narrative-api/) — The Narrative API from Convai — 11 operation(s) for narrative.
 - [Convai Streaming API](https://apis.io/apis/convai-com/convai-com-streaming-api/) — The Streaming API from Convai — 1 operation(s) for streaming.
 - [Convai TTS API](https://apis.io/apis/convai-com/convai-com-tts-api/) — The TTS API from Convai — 3 operation(s) for tts.
+- [Convai App API](https://apis.io/apis/convai-com/convai-com-app-api/) — The app API from Convai — 12 operation(s) for app.
+- [Convai Disconnect API](https://apis.io/apis/convai-com/convai-com-disconnect-api/) — The Disconnect API from Convai — 1 operation(s) for disconnect.
+- [Convai Healthz API](https://apis.io/apis/convai-com/convai-com-healthz-api/) — The Healthz API from Convai — 1 operation(s) for healthz.
+- [Convai Latency API](https://apis.io/apis/convai-com/convai-com-latency-api/) — The latency API from Convai — 1 operation(s) for latency.
 
 ### Published properties
 
@@ -93,7 +96,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Convai Com Agentic Access](https://apis.io/agentic-access/convai-com/convai-com-agentic-access/)
+- [Convai Agentic Access](https://apis.io/agentic-access/convai-com/convai-com-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -102,10 +105,11 @@ The data models the API reads and writes.
 - [Convai Character](https://apis.io/schemas/convai-com/convai-character/)
 - [Convai Interaction](https://apis.io/schemas/convai-com/convai-interaction/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Convai Com Context](https://apis.io/jsonld/convai-com/convai-com-context/)
 - [Convai Context](https://apis.io/jsonld/convai-com/convai-context/)
 
 #### Collections (30)
@@ -139,23 +143,25 @@ Postman and Open Collection request collections.
 - [Convai Character Characters Interaction API](https://apis.io/collections/convai-com/postman-convai-com-interaction-api/)
 - …and 5 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Convai — jsonschema rules](https://apis.io/rules/convai-com/convai-com-jsonschema-spectral-rules/)
+- [Convai API Rules](https://apis.io/rules/convai-com/convai-com-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Convai Com Authentication](https://apis.io/security/convai-com/convai-com-authentication/)
-- [Convai Com Domain Security](https://apis.io/security/convai-com/convai-com-domain-security/)
+- [Convai Authentication](https://apis.io/security/convai-com/convai-com-authentication/)
+- [Convai Domain Security](https://apis.io/security/convai-com/convai-com-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
+- [Convai Price Estimates](https://apis.io/plans/convai-com/convai-com-price-estimates/)
 - [Convai Plans Pricing](https://apis.io/plans/convai-com/convai-plans-pricing/)
 
 #### Rate limits (1)
@@ -176,32 +182,34 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.convai.com/)
 - [Documentation](https://docs.convai.com)
+- [Getting started](https://docs.convai.com/api-docs/no-code-experiences/convai-xr-animation-capture-app/convai-xr-animation-capture-app-setup)
 - [Pricing](https://convai.com/pricing)
 - [Blog](https://convai.com/blog)
 - [Terms of service](https://convai.com/terms-of-service)
 - [Privacy policy](https://convai.com/privacy-policy)
 - [GitHub](https://github.com/Conv-AI)
+- [Status](https://status.convai.com/)
 
 ## API Evangelist rating
 
-**Kin Score 48.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 43.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 51.5 |
+| Discoverability | 69.6 |
+| Contract quality | 59.4 |
 | Contract governance | 9.8 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 63.1 |
-| Access clarity | 71.1 |
+| Access clarity | 36.2 |
 
-**Agent readiness 25.8** — agent-aware
+**Agent readiness 26.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
@@ -220,8 +228,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — AI & Biometrics
+**Regulatory alignment 17.3** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/convai-com/](https://apis.io/providers/convai-com/).
 
