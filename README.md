@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Convai builds conversational AI for interactive characters in games and virtual worlds. Its API covers character creation and configuration, chat sessions and history, knowledge banks, speech and text-to-speech, custom LLM integration and evaluation.
+Convai builds conversational AI for interactive characters in games and virtual worlds. Its API enables developers to create, configure, and manage AI-driven characters that can engage users through natural language chat, voice synthesis, and multimodal interactions. The platform provides endpoints for character creation, real‑time chat sessions, conversation history retrieval, knowledge‑base integration, speech synthesis, text‑to‑speech conversion, and custom large language model (LLM) integration. Additionally, Convai offers tools for evaluating AI performance, managing user permissions, and scaling deployments across cloud infrastructure, making it suitable for game studios, virtual reality experiences, and immersive applications.
 
 **Areas:** Artificial Intelligence · Conversational AI · Characters · NPCs · Virtual Worlds · Games · Avatars · Speech · Text-to-Speech · WebRTC
 
@@ -157,10 +157,11 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Convai Authentication](https://apis.io/security/convai-com/convai-com-authentication/)
 - [Convai Domain Security](https://apis.io/security/convai-com/convai-com-domain-security/)
 
-#### Plans and pricing (2)
+#### Plans and pricing (3)
 
 Published plans, tiers and prices.
 
+- [Convai Plans Pricing](https://apis.io/plans/convai-com/convai-com-plans-pricing/)
 - [Convai Price Estimates](https://apis.io/plans/convai-com/convai-com-price-estimates/)
 - [Convai Plans Pricing](https://apis.io/plans/convai-com/convai-plans-pricing/)
 
